@@ -1,7 +1,7 @@
 {
   "weekId": "2026-11-28",
   "createdAt": "2026-11-27T17:24:31.426Z",
-  "updatedAt": "2026-11-28T04:09:31.859Z",
+  "updatedAt": "2026-11-28T22:31:21.435Z",
   "red": {
     "id": "40d95e660c301c2d8a5a7a6317017b65",
     "sport": "soccer_epl",
@@ -34,8 +34,11 @@
         "draw": 4.56,
         "away": 5.77
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        4
+      ],
       "colour": "yellow"
     },
     {
@@ -50,8 +53,11 @@
         "draw": 4,
         "away": 1.55
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        0,
+        0
+      ],
       "colour": "green"
     },
     {
@@ -66,8 +72,11 @@
         "draw": 4.08,
         "away": 4.69
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        0
+      ],
       "colour": "brown"
     },
     {
@@ -82,8 +91,11 @@
         "draw": 3.97,
         "away": 1.7
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        1
+      ],
       "colour": "blue"
     },
     {
@@ -98,8 +110,11 @@
         "draw": 3.18,
         "away": 3.37
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        0
+      ],
       "colour": "pink"
     },
     {
@@ -114,8 +129,11 @@
         "draw": 3.57,
         "away": 3.16
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        0,
+        1
+      ],
       "colour": "black"
     }
   ],
@@ -196,8 +214,11 @@
         "draw": 3.77,
         "away": 1.97
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        2
+      ],
       "colour": "pink"
     },
     {
