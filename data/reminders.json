@@ -1,7 +1,4 @@
 {
-  "2026-10-17": {
-    "_fulltime": true
-  },
   "2026-10-24": {
     "delooze29@googlemail.com": [
       "morning"
@@ -28,5 +25,10 @@
       "morning"
     ],
     "_fulltime": true
+  },
+  "2026-12-05": {
+    "delooze29@googlemail.com": [
+      "eve"
+    ]
   }
 }
