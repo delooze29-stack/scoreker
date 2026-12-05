@@ -1,7 +1,7 @@
 {
   "weekId": "2026-12-05",
   "createdAt": "2026-12-04T15:50:43.490Z",
-  "updatedAt": "2026-12-04T15:50:43.490Z",
+  "updatedAt": "2026-12-05T22:43:49.415Z",
   "red": {
     "id": "04d179c8e39e54b01cb2a4477a92b5f5",
     "sport": "soccer_epl",
@@ -14,8 +14,11 @@
       "draw": 3.81,
       "away": 2.02
     },
-    "status": "NS",
-    "result": null,
+    "status": "FT",
+    "result": [
+      3,
+      0
+    ],
     "colour": "red"
   },
   "free": [
@@ -47,8 +50,11 @@
         "draw": 3.76,
         "away": 4.24
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        1
+      ],
       "colour": "green"
     },
     {
@@ -63,8 +69,11 @@
         "draw": 3.77,
         "away": 3.92
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        4,
+        1
+      ],
       "colour": "brown"
     },
     {
@@ -79,8 +88,11 @@
         "draw": 3.55,
         "away": 1.91
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        1
+      ],
       "colour": "blue"
     },
     {
@@ -95,8 +107,11 @@
         "draw": 3.26,
         "away": 2.25
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        0,
+        2
+      ],
       "colour": "pink"
     },
     {
@@ -111,8 +126,11 @@
         "draw": 3,
         "away": 2.96
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        0
+      ],
       "colour": "black"
     }
   ],
@@ -129,8 +147,11 @@
         "draw": 4.98,
         "away": 7.78
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        0,
+        2
+      ],
       "colour": "yellow"
     },
     {
@@ -145,8 +166,11 @@
         "draw": 4.59,
         "away": 6.69
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        1
+      ],
       "colour": "green"
     },
     {
@@ -161,8 +185,11 @@
         "draw": 4.55,
         "away": 5.38
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        3,
+        1
+      ],
       "colour": "brown"
     },
     {
@@ -177,8 +204,11 @@
         "draw": 4.13,
         "away": 4.66
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        3,
+        3
+      ],
       "colour": "blue"
     },
     {
