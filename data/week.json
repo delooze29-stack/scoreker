@@ -1,7 +1,7 @@
 {
   "weekId": "2026-12-12",
   "createdAt": "2026-12-12T00:24:08.681Z",
-  "updatedAt": "2026-12-13T06:30:29.748Z",
+  "updatedAt": "2026-12-14T06:28:25.261Z",
   "red": {
     "id": "4a78f8f8558fc3875cacace824040b2d",
     "sport": "soccer_efl_champ",
@@ -91,8 +91,11 @@
         "draw": 3.6,
         "away": 2.01
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        2
+      ],
       "colour": "blue"
     },
     {
@@ -147,8 +150,11 @@
         "draw": 4.01,
         "away": 5.26
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        4,
+        1
+      ],
       "colour": "yellow"
     },
     {
@@ -182,8 +188,11 @@
         "draw": 3.92,
         "away": 4.62
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        1
+      ],
       "colour": "brown"
     },
     {
@@ -217,8 +226,11 @@
         "draw": 3.11,
         "away": 2.12
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        2
+      ],
       "colour": "pink"
     },
     {
@@ -253,8 +265,11 @@
       "draw": 3.73,
       "away": 2.13
     },
-    "status": "NS",
-    "result": null
+    "status": "FT",
+    "result": [
+      2,
+      1
+    ]
   },
   "redKickoff": "2026-12-12T12:30:00Z",
   "freeLock": "2026-12-12T15:00:00.000Z",
