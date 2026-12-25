@@ -1,0 +1,235 @@
+{
+  "weekId": "2026-12-26",
+  "createdAt": "2026-12-25T14:40:35.556Z",
+  "updatedAt": "2026-12-25T14:40:35.556Z",
+  "red": {
+    "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "sport": "soccer_epl",
+    "league": "PL",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "odds": {
+      "home": 2.13,
+      "draw": 3.48,
+      "away": 3.25
+    },
+    "status": "NS",
+    "result": null,
+    "colour": "red"
+  },
+  "free": [
+    {
+      "id": "61bf45ee8c5c3d4adbe8352cdab1a3fc",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 1.69,
+        "draw": 3.92,
+        "away": 4.32
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "yellow"
+    },
+    {
+      "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 1.89,
+        "draw": 3.46,
+        "away": 3.9
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "green"
+    },
+    {
+      "id": "b5e0cc7b85ce8076bc34ed6def01a063",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 3.87,
+        "draw": 3.31,
+        "away": 1.95
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "brown"
+    },
+    {
+      "id": "8e5dc78d8cc905482fadfab96edc31c3",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 3.65,
+        "draw": 3.73,
+        "away": 1.89
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "blue"
+    },
+    {
+      "id": "314e3c225a7fd237280c9630b2cec9f2",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 2.05,
+        "draw": 3.83,
+        "away": 3.05
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "pink"
+    },
+    {
+      "id": "79dcbbbd67ed17ef1ca23339107867dc",
+      "sport": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 2.46,
+        "draw": 3.31,
+        "away": 2.75
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "black"
+    }
+  ],
+  "clear": [
+    {
+      "id": "680ffa7384c1137e4ff2049506e55af2",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "odds": {
+        "home": 5.63,
+        "draw": 4.44,
+        "away": 1.51
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "yellow"
+    },
+    {
+      "id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "odds": {
+        "home": 4.6,
+        "draw": 4.24,
+        "away": 1.64
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "green"
+    },
+    {
+      "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Fulham",
+      "away": "Brighton and Hove Albion",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 3.97,
+        "draw": 3.63,
+        "away": 1.86
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "brown"
+    },
+    {
+      "id": "ea74062cacb8d0c5b9267b578f2c63db",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "odds": {
+        "home": 3.72,
+        "draw": 3.96,
+        "away": 1.85
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "blue"
+    },
+    {
+      "id": "5b74cd66d034e40568553b0e702b69f1",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "odds": {
+        "home": 2.02,
+        "draw": 3.71,
+        "away": 3.32
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "pink"
+    },
+    {
+      "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+      "sport": "soccer_epl",
+      "league": "PL",
+      "home": "Tottenham Hotspur",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "odds": {
+        "home": 2.22,
+        "draw": 3.49,
+        "away": 3.04
+      },
+      "status": "NS",
+      "result": null,
+      "colour": "black"
+    }
+  ],
+  "tiebreak": {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "sport": "soccer_epl",
+    "league": "PL",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "kickoff": "2026-12-27T19:00:00Z",
+    "odds": {
+      "home": 7.11,
+      "draw": 4.82,
+      "away": 1.39
+    },
+    "status": "NS",
+    "result": null
+  },
+  "redKickoff": "2026-12-26T12:30:00Z",
+  "freeLock": "2026-12-26T15:00:00.000Z",
+  "notes": []
+}
