@@ -1,7 +1,7 @@
 {
   "weekId": "2026-12-26",
   "createdAt": "2026-12-25T14:40:35.556Z",
-  "updatedAt": "2026-12-27T01:41:53.169Z",
+  "updatedAt": "2026-12-27T20:41:31.353Z",
   "red": {
     "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
     "sport": "soccer_epl",
@@ -169,8 +169,11 @@
         "draw": 4.24,
         "away": 1.64
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        1,
+        3
+      ],
       "colour": "green"
     },
     {
@@ -223,8 +226,11 @@
         "draw": 3.71,
         "away": 3.32
       },
-      "status": "NS",
-      "result": null,
+      "status": "FT",
+      "result": [
+        2,
+        0
+      ],
       "colour": "pink"
     },
     {
@@ -259,8 +265,11 @@
       "draw": 4.82,
       "away": 1.39
     },
-    "status": "NS",
-    "result": null
+    "status": "LIVE",
+    "result": [
+      1,
+      1
+    ]
   },
   "redKickoff": "2026-12-26T12:30:00Z",
   "freeLock": "2026-12-26T15:00:00.000Z",
