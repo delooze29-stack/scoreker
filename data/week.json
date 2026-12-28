@@ -1,7 +1,7 @@
 {
   "weekId": "2026-12-26",
   "createdAt": "2026-12-25T14:40:35.556Z",
-  "updatedAt": "2026-12-27T20:41:31.353Z",
+  "updatedAt": "2026-12-28T02:10:44.594Z",
   "red": {
     "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
     "sport": "soccer_epl",
@@ -265,7 +265,7 @@
       "draw": 4.82,
       "away": 1.39
     },
-    "status": "LIVE",
+    "status": "FT",
     "result": [
       1,
       1
